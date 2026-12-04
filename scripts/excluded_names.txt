@@ -6,9 +6,16 @@ _guard_check_icall
 _guard_check_icall_nop
 entry
 start
+_start
 _guard_dispatch_icall
 _guard_dispatch_icall_nop
 TlsIndex
 _tls_index
 WinMain
 main
+new_handler
+Breakpad_HandlePureVirtualCall
+malloc
+free
+_stricmp
+XMemAllocDefault

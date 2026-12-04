@@ -2,7 +2,9 @@
 
 There must be just a single row per each RVA.
 RVAs are `0x{address - base:016x}`, for example, `0x140001234` with an image base of `0x140000000` is submitted as `0x0000000000001234`.
-In the name field, `\\`, `\t`, `\r`, and `\n` represent a literal backslash, tab, carriage return, and newline, respectively.
+Names follow conventions:
+  - `ClassName_MethodName`
+  - `g_GlobalVar`
 
 ## Import the names
 
@@ -50,4 +52,4 @@ A pull request edits the tracked `names.tsv` in place. It keeps every existing r
 
 ## Which names to share
 
-An address with only a default placeholder such as `sub_1234` or `def_5678` has no place in the export. Only meaningful names are eligible.
+An address with only a default placeholder such as `sub_140001234` or `def_140001234` has no place in the export. Only meaningful names are eligible.

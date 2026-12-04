@@ -36,9 +36,13 @@ def is_default_symbol(view, symbol):
                                symbol.raw_name)
     if placeholder and (placeholder[1] or int(placeholder[2], 16) == symbol.address):
         return True
+    # Library names from signature matching are guesses: identical code, such as an
+    # exception funclet, often matches an unrelated library function. Renaming one
+    # makes it a user symbol, which is exported.
+    if symbol.type == SymbolType.LibraryFunctionSymbol:
+        return True
     # Automatic thunk names j_<target> follow the target, like IDA's, which are not shared.
-    if symbol.raw_name.startswith("j_") and symbol.type in {SymbolType.FunctionSymbol,
-                                                            SymbolType.LibraryFunctionSymbol}:
+    if symbol.raw_name.startswith("j_") and symbol.type == SymbolType.FunctionSymbol:
         return True
     if symbol.type == SymbolType.DataSymbol and symbol.binding == SymbolBinding.NoBinding:
         string = view.get_string_at(symbol.address)
@@ -60,15 +64,13 @@ def export_binary_ninja_names(view):
         SymbolType.ImportedFunctionSymbol,
         SymbolType.DataSymbol,
         SymbolType.ImportedDataSymbol,
-        SymbolType.ImportAddressSymbol,
     }
-    function_types = {SymbolType.FunctionSymbol, SymbolType.LibraryFunctionSymbol}
     candidates = {}
-    # Library signatures often match many identical tiny functions; one name
-    # automatically given to several functions cannot identify any of them.
-    auto_function_addresses = {}
     user_names = {}
+    import_slots = set()
     for symbol in view.get_symbols():
+        if symbol.type == SymbolType.ImportAddressSymbol:
+            import_slots.add(symbol.address)
         if symbol.type not in symbol_types:
             continue
         name = symbol.raw_name
@@ -79,22 +81,9 @@ def export_binary_ninja_names(view):
             continue
         if is_default_symbol(view, symbol):
             continue
-        auto_function = symbol.auto and symbol.type in function_types
-        if auto_function:
-            auto_function_addresses.setdefault(name, set()).add(address)
-        names = candidates.setdefault(address, {})
-        names[name] = names.get(name, True) and auto_function
+        candidates.setdefault(address, set()).add(name)
         if not symbol.auto:
             user_names.setdefault(address, set()).add(name)
-
-    ambiguous = {name for name, addresses in auto_function_addresses.items() if len(addresses) > 1}
-    for address in list(candidates):
-        names = {name for name, auto_function in candidates[address].items()
-                 if not (auto_function and name in ambiguous)}
-        if names:
-            candidates[address] = names
-        else:
-            del candidates[address]
 
     count = 0
     temp_path = None
@@ -105,6 +94,10 @@ def export_binary_ninja_names(view):
             tsv.write("rva\tname\n")
             for address, names in sorted(candidates.items()):
                 if view.get_segment_at(address) is None:
+                    continue
+                # Every tool names import address table entries from the import table,
+                # and IDA and Ghidra do not export them.
+                if address in import_slots:
                     continue
                 # A user name wins over an automatic one at the same address, such as
                 # a reviewed name on an import stub that keeps its import symbol.
