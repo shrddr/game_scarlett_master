@@ -1,31 +1,53 @@
-# Shared reverse-engineering names
+## File format
 
-`names.tsv` is the reviewed list of function and global data names for one exact binary build. The exporters also pick up some address labels and import slots, depending on the tool. A named global can be exported even if it has no recovered type. Decompiler local variables, function parameters, and type definitions are outside this format.
+There must be just a single row per each RVA.
+RVAs are `0x{address - base:016x}`, for example, `0x140001234` with an image base of `0x140000000` is submitted as `0x0000000000001234`.
+In the name field, `\\`, `\t`, `\r`, and `\n` represent a literal backslash, tab, carriage return, and newline, respectively.
 
-## Export from your tool
+## Import the names
 
-Open the binary or its analysis database and let analysis finish. Each script writes or replaces `names.tsv` beside the script and prints the row count and image base.
+Run the importer from `scripts/`. It reads `names.tsv` from the repository root.
 
 | Tool | How to run |
 | --- | --- |
-| IDA | Choose **File → Script file…** and select `ida.py`. The script reads IDA's name list and adds function entries missing from that list. |
-| Ghidra | In **Window → Script Manager**, add the script's directory to the script directories and run `ExportNames.java`. It uses Ghidra's built-in Java scripting. |
-| Binary Ninja | Choose **File → Run Script…** and select `binary_ninja.py`. The script uses the current BinaryView. |
+| IDA | Choose **File → Script file…** and select `scripts/to_ida.py`. |
+| Ghidra | Set up the [Ghidra script directory](#ghidra-script-directory), then run `to_ghidra.java`. |
+| Binary Ninja | Choose **File → Run Script…** and select `scripts/to_binary_ninja.py`. |
 
-## File format
+The importers validate the TSV before editing the database. They add missing names, replace default placeholders, and report conflicting names, unmapped addresses, and names rejected by the tool. A missing row has no effect. To apply reviewed renames over existing names, copy `scripts/` into a scratch directory, enable `OVERWRITE_EXISTING` in the copied importer, and put a `names.tsv` with only the intended renames next to `scripts/`. Save the database after reviewing the import summary.
 
-The header is `address` and `name`, separated by one tab. Rows are UTF-8 with LF line endings and sorted by address. Addresses are fixed-width hexadecimal relative virtual addresses (RVAs), calculated as `virtual address - current image base`. For example, an address of `0x140001234` with a base of `0x140000000` appears as `0x0000000000001234`. Add your local image base to the RVA to navigate to the symbol.
+## Export from your tool
 
-There is one row per address in the mapped image at or above the image base. The exporters can choose different names for aliases at the same address. In the name field, `\\`, `\t`, `\r`, and `\n` represent a literal backslash, tab, carriage return, and newline, respectively. Names can include analyzer-generated defaults such as `sub_…` and `FUN_…`.
+Run the exporter from `scripts/`. It writes or replaces `names.tsv` in the repository root and prints the row count and image base.
+
+| Tool | How to run |
+| --- | --- |
+| IDA | Choose **File → Script file…** and select `scripts/from_ida.py`. |
+| Ghidra | Set up the [Ghidra script directory](#ghidra-script-directory), then run `from_ghidra.java`. |
+| Binary Ninja | Choose **File → Run Script…** and select `scripts/from_binary_ninja.py`. The script uses the current BinaryView. |
+
+All exporters skip the names in `scripts/excluded_names.txt` at any address. The file is UTF-8 with one exact, case-sensitive name per line. Use it for loader names that vary between tools.
+
+### Ghidra script directory
+
+1. Open the program in Ghidra's **CodeBrowser**, then open **Window → Script Manager**.
+2. Click **Manage Script Directories**, the toolbar button with a bulleted list icon. This opens the **Bundle Manager**.
+3. Click **+ (Add Bundles)**. In the chooser, select the repo's **`scripts/` folder**, which contains both Java files, then confirm. Ghidra reports **No bundle type** if you select an individual `.java` file here.
+4. Check that `scripts/` is enabled. If you previously registered the repository root, uncheck that entry. Close the Bundle Manager. Back in the Script Manager, select **All Scripts**. If the scripts are missing, click **Refresh Script List**.
+5. In the filter field, type `to_ghidra` to import or `from_ghidra` to export. Double-click the matching row to run the script and check the Console for its summary.
+
+Keep both Java files in `scripts/` because the importer uses code from the exporter. Both scripts resolve `names.tsv` one directory above `scripts/`. The exporter reads `scripts/excluded_names.txt`.
 
 ## Collaborate through pull requests
 
-1. **Seed the repo.** Record the target filename and SHA-256 below, export the initial names into this directory, and commit `README.md` and `names.tsv`.
-2. **Use reviewed names.** Open the same binary build and check that a known function and data address map to the same RVAs in your tool. For agents, share the repo and ask them to read `names.tsv`, match each relevant RVA in the active database, and check any conflicting name before applying it.
-3. **Propose changes.** Run the exporter from a scratch copy of the script. Compare its `names.tsv` with the tracked file, for example with `git diff --no-index -- names.tsv /path/to/scratch/names.tsv`. Copy the intended additions and renames into the tracked TSV in address order. A symbol missing from another tool's export can reflect a difference in analysis. Include a deletion only when you intend to propose one.
-4. **Review and merge.** In the pull request, give the RVA and a short reason for each substantive name change, such as a relevant cross-reference or how the function uses the data. The maintainer verifies the proposals in their own database before merging.
+A pull request edits the tracked `names.tsv` in place. It keeps every existing row and changes only the rows it proposes, so renaming one function is a one-line diff.
 
-| Target | Value |
-| --- | --- |
-| Filename | Fill in before seeding |
-| SHA-256 | Fill in before seeding |
+1. **Use the shared names.** Pull the latest `names.tsv` and run the importer for your tool. Agents can also read `names.tsv` and apply individual names by RVA.
+2. **Name things.** Work in your database as usual.
+3. **Export over the tracked file.** Run the exporter for your tool. It overwrites `names.tsv`, and `git diff names.tsv` shows how your database differs from the shared list.
+4. **Keep only your proposals.** The diff can also contain rows you did not mean to change: names your tool picks differently for an alias, or rows missing because your database lacks them. Stage only the intended hunks with `git add -p names.tsv`, then discard the rest with `git restore names.tsv`. A removed row is never implied: to propose a deletion, stage it deliberately and explain it.
+5. **Open a pull request.** For each substantive change, give the RVA and a short reason, such as a relevant cross-reference or how the function uses the data. The maintainer verifies the proposals in their own database before merging.
+
+## Which names to share
+
+An address with only a default placeholder such as `sub_1234` or `def_5678` has no place in the export. Only meaningful names are eligible.

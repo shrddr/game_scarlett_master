@@ -1,0 +1,14 @@
+TlsCallback_0
+tls_callback_0
+TlsCallback_1
+tls_callback_1
+_guard_check_icall
+_guard_check_icall_nop
+entry
+start
+_guard_dispatch_icall
+_guard_dispatch_icall_nop
+TlsIndex
+_tls_index
+WinMain
+main
