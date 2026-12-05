@@ -1,10 +1,13 @@
 ## File format
 
 There must be just a single row per each RVA.
+
 RVAs are `0x{address - base:016x}`, for example, `0x140001234` with an image base of `0x140000000` is submitted as `0x0000000000001234`.
+
 Names follow conventions:
-  - `ClassName_MethodName`
-  - `g_GlobalVar`
+  - class method: `ClassName_MethodName`
+  - multiuse/folded helper function (uses hex notation): `call_virtual_20`
+  - static variable: `g_GlobalVar`
 
 ## Import the names
 
