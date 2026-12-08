@@ -4,10 +4,16 @@ There must be just a single row per each RVA.
 
 RVAs are `0x{address - base:016x}`, for example, `0x140001234` with an image base of `0x140000000` is submitted as `0x0000000000001234`.
 
-Names follow conventions:
-  - class method: `ClassName_MethodName`
-  - multiuse/folded helper function (uses hex notation): `call_virtual_20`
-  - static variable: `g_GlobalVar`
+Guessed names follow conventions:
+- class method: `ClassName_MethodName`
+- multiuse/folded helper function (uses hex notation): `call_virtual_20`
+- static variable: `g_GlobalVar`
+  
+Names matched to earlier games or hash-derived carry exact names:
+- `rmc`: Render Model Core (e.g., `rmcDrawable`, `rmcLodGroup`)
+- `grm`: Graphics Model (e.g., `grmShaderGroup`, `grmModel`, `grmGeometry`)
+- `grc`: Graphics Core (e.g., `grcTexture`, `grcVertexBuffer`)
+- `pg`: Paging (e.g., `pgBase`, `pgDictionary`)
 
 ## Import the names
 
