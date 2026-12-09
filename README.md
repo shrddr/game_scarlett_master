@@ -10,10 +10,12 @@ Guessed names follow conventions:
 - static variable: `g_GlobalVar`
   
 Names matched to earlier games or hash-derived carry exact names:
-- `rmc`: Render Model Core (e.g., `rmcDrawable`)
-- `grm`: Graphics Model (e.g., `grmShaderGroup`, `grmLodGroup`, `grmGeometry`)
-- `grc`: Graphics Core (e.g., `grcTexture`, `grcVertexBuffer`)
-- `pg`: Paging (e.g., `pgBase`, `pgDictionary`)
+- `rmc`: Render Model Core `rmcDrawable`)
+- `grm`: Graphics Model (`grmShaderGroup`, `grmLodGroup`, `grmGeometry`)
+- `grc`: Graphics Core (`grcTexture`, `grcVertexBuffer`)
+- `pg`: Paging (`pgBase`, `pgDictionary`)
+- `ph`: Physics (`phBound`, `phInst`)
+- `cr`: Creature (`crSkeleton`, `crAnimation`)
 
 ## Import the names
 
