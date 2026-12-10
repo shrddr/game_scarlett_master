@@ -39,7 +39,7 @@ Guessed names follow conventions:
 - multiuse/folded helper function (uses hex notation): `call_virtual_20`
 - static variable: `g_GlobalVar`
   
-Names matched to earlier games or hash-derived carry exact names:
+Classes matched to earlier games or hash-derived carry exact names:
 - `rmc`: Render Model Core `rmcDrawable`)
 - `grm`: Graphics Model (`grmShaderGroup`, `grmLodGroup`, `grmGeometry`)
 - `grc`: Graphics Core (`grcTexture`, `grcVertexBuffer`)
