@@ -4,16 +4,15 @@
   "size": "120181760",
   "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993"
  },
- "functions": 439471,
- "named": 10424,
- "percent": 2.372,
- "named_data": 3745,
+ "functions": 439472,
+ "named": 10681,
+ "percent": 2.43,
+ "named_data": 3766,
  "classes": {
   "RenderSharedBindings": 256,
   "GpuGraphicsContext": 222,
   "RenderDevice": 217,
   "GpuTextureStreaming": 205,
-  "rage": 125,
   "WorldSys": 113,
   "GpuComputeContext": 95,
   "RenderPass": 93,
@@ -23,848 +22,849 @@
   "GpuSharedBindings": 77,
   "RtBvh": 62,
   "GpuDynamicUpload": 48,
-  "GpuHeap": 47
+  "GpuHeap": 47,
+  "RenderWindNew": 46
  },
  "regions": [
   {
    "start": "0x1000",
    "end": "0x128c60",
    "functions": 3663,
-   "named": 258,
+   "named": 263,
    "label": "GpuGraphicsContext / RenderDevice"
   },
   {
    "start": "0x128cb0",
-   "end": "0x225110",
+   "end": "0x2250e0",
    "functions": 3663,
-   "named": 115,
+   "named": 127,
    "label": "RenderSharedBindings / GpuTextureStreaming"
   },
   {
-   "start": "0x225140",
-   "end": "0x3443b0",
+   "start": "0x225110",
+   "end": "0x3441f0",
    "functions": 3663,
-   "named": 89,
+   "named": 99,
    "label": "CpuTextureImage / RenderDevice"
   },
   {
-   "start": "0x3445f0",
-   "end": "0x43b770",
+   "start": "0x3443b0",
+   "end": "0x43b760",
    "functions": 3663,
-   "named": 65,
+   "named": 69,
    "label": "RenderEntityMeshletCulling / GpuTextureStreaming"
   },
   {
-   "start": "0x43b780",
-   "end": "0x5293b0",
+   "start": "0x43b770",
+   "end": "0x529380",
    "functions": 3663,
    "named": 84,
    "label": "RsonWriter / GpuComputeContext"
   },
   {
-   "start": "0x5293f0",
-   "end": "0x625880",
+   "start": "0x5293b0",
+   "end": "0x625830",
    "functions": 3663,
-   "named": 43,
+   "named": 51,
    "label": "Cipher / ModelTags"
   },
   {
-   "start": "0x6258a0",
-   "end": "0x6fe260",
+   "start": "0x625880",
+   "end": "0x6fe1a0",
    "functions": 3663,
-   "named": 69,
+   "named": 71,
    "label": "ComputeGraphBuffers / GpuBufferView"
   },
   {
-   "start": "0x6fe2d0",
-   "end": "0x8031d0",
+   "start": "0x6fe260",
+   "end": "0x8031a0",
    "functions": 3663,
-   "named": 56,
+   "named": 57,
    "label": "RenderDevice / fragType"
   },
   {
-   "start": "0x8033d0",
-   "end": "0x90a840",
+   "start": "0x8031d0",
+   "end": "0x90a820",
    "functions": 3663,
-   "named": 70,
+   "named": 75,
    "label": "Rpf9Layout / GpuGraphicsContext"
   },
   {
-   "start": "0x90af80",
-   "end": "0xa0cca0",
+   "start": "0x90a840",
+   "end": "0xa0c400",
    "functions": 3663,
    "named": 71,
    "label": "GpuTextureReadback / RenderSharedBindings"
   },
   {
-   "start": "0xa0ccc0",
-   "end": "0xafff80",
+   "start": "0xa0cca0",
+   "end": "0xaffed0",
    "functions": 3663,
-   "named": 65,
+   "named": 70,
    "label": "GpuShaderData / CControlMgr"
   },
   {
-   "start": "0xb000c0",
-   "end": "0xc06950",
+   "start": "0xafff80",
+   "end": "0xc06910",
    "functions": 3663,
    "named": 68,
    "label": "ScaleformShader / RenderWindNew"
   },
   {
-   "start": "0xc06970",
-   "end": "0xd16f30",
+   "start": "0xc06950",
+   "end": "0xd16ee0",
    "functions": 3663,
-   "named": 91,
+   "named": 93,
    "label": "RenderTarget / RenderMipGenerationTarget"
   },
   {
-   "start": "0xd170d0",
-   "end": "0xe282f0",
+   "start": "0xd16f30",
+   "end": "0xe280e0",
    "functions": 3663,
    "named": 27,
    "label": "RenderIndexRemap / RenderPass"
   },
   {
-   "start": "0xe28320",
-   "end": "0xf48700",
+   "start": "0xe282f0",
+   "end": "0xf486d0",
    "functions": 3663,
    "named": 25,
-   "label": "0xe28320"
+   "label": "0xe282f0"
   },
   {
-   "start": "0xf487d0",
-   "end": "0x1091020",
+   "start": "0xf48700",
+   "end": "0x1090f40",
    "functions": 3663,
-   "named": 68,
+   "named": 71,
    "label": "RenderCascadeshadowsClassify / VehicleGlassComponent"
   },
   {
-   "start": "0x1091050",
-   "end": "0x11bc330",
+   "start": "0x1091020",
+   "end": "0x11bc300",
    "functions": 3663,
-   "named": 35,
+   "named": 37,
    "label": "RenderPass / ImmediateMode"
   },
   {
-   "start": "0x11bc360",
-   "end": "0x12e11a0",
+   "start": "0x11bc330",
+   "end": "0x12e10d0",
    "functions": 3663,
-   "named": 49,
+   "named": 52,
    "label": "GraphicsDepthStencilState / SamplerState"
   },
   {
-   "start": "0x12e1260",
-   "end": "0x140dd30",
+   "start": "0x12e11a0",
+   "end": "0x140dcf0",
    "functions": 3663,
    "named": 49,
    "label": "RenderIndirectLayoutBuilder / WorldSys"
   },
   {
-   "start": "0x140e200",
-   "end": "0x15326b0",
+   "start": "0x140dd30",
+   "end": "0x15325d0",
    "functions": 3663,
    "named": 51,
    "label": "DepthTargetViewSet / grcTexture"
   },
   {
-   "start": "0x1532a50",
-   "end": "0x1671470",
+   "start": "0x15326b0",
+   "end": "0x1671410",
    "functions": 3663,
    "named": 77,
    "label": "GpuQueueFence / RenderTarget"
   },
   {
-   "start": "0x1671530",
-   "end": "0x1791cf0",
+   "start": "0x1671470",
+   "end": "0x1791cb0",
    "functions": 3663,
    "named": 33,
    "label": "Imposter / grcTexture"
   },
   {
-   "start": "0x1791ec0",
-   "end": "0x18ba7c0",
+   "start": "0x1791cf0",
+   "end": "0x18ba7a0",
    "functions": 3663,
-   "named": 60,
+   "named": 61,
    "label": "crBoneNameTrieBuilder / crSkeletonData"
   },
   {
-   "start": "0x18ba820",
-   "end": "0x19bb8a0",
+   "start": "0x18ba7c0",
+   "end": "0x19bb810",
    "functions": 3663,
    "named": 43,
    "label": "CGameConfig / jpeg"
   },
   {
-   "start": "0x19bb9c0",
-   "end": "0x1ad8a70",
+   "start": "0x19bb8a0",
+   "end": "0x1ad8a60",
    "functions": 3663,
    "named": 58,
    "label": "GpuDescriptorTableCopies / AudioConfig"
   },
   {
-   "start": "0x1ad8ab0",
-   "end": "0x1c1f6d0",
+   "start": "0x1ad8a70",
+   "end": "0x1c1f660",
    "functions": 3663,
-   "named": 73,
+   "named": 75,
    "label": "skel / LayeredMaterial"
   },
   {
-   "start": "0x1c1f720",
-   "end": "0x1dceb60",
+   "start": "0x1c1f6d0",
+   "end": "0x1dceaf0",
    "functions": 3663,
    "named": 137,
    "label": "GpuTextureStreamingAllocationCache / Ped"
   },
   {
-   "start": "0x1dcec00",
-   "end": "0x1fdd760",
+   "start": "0x1dceb60",
+   "end": "0x1fdd640",
    "functions": 3663,
-   "named": 188,
+   "named": 189,
    "label": "WorldSys / GpuGraphicsTextureUseAdapter"
   },
   {
-   "start": "0x1fdd960",
-   "end": "0x20a44a0",
+   "start": "0x1fdd760",
+   "end": "0x20a43d0",
    "functions": 3663,
    "named": 81,
    "label": "RenderSharedBindings"
   },
   {
-   "start": "0x20a4500",
-   "end": "0x21488a0",
+   "start": "0x20a44a0",
+   "end": "0x21487e0",
    "functions": 3663,
-   "named": 53,
+   "named": 60,
    "label": "GpuTextureStreaming / LockedAllocator"
   },
   {
-   "start": "0x2148930",
-   "end": "0x2249a70",
+   "start": "0x21488a0",
+   "end": "0x2249a60",
    "functions": 3663,
-   "named": 331,
+   "named": 333,
    "label": "RenderLifecycle / RenderSettingsProvider"
   },
   {
-   "start": "0x2249ab0",
-   "end": "0x22ce1e0",
+   "start": "0x2249a70",
+   "end": "0x22ce1a0",
    "functions": 3663,
    "named": 73,
    "label": "WorldSys / CAssistedMovementRouteStore"
   },
   {
-   "start": "0x22ce200",
-   "end": "0x2318780",
+   "start": "0x22ce1e0",
+   "end": "0x2318720",
    "functions": 3663,
    "named": 1,
-   "label": "0x22ce200"
+   "label": "0x22ce1e0"
   },
   {
-   "start": "0x23187a0",
-   "end": "0x2378d60",
+   "start": "0x2318780",
+   "end": "0x2378d40",
    "functions": 3663,
    "named": 29,
    "label": "MapInputHandler / RenderWindNew"
   },
   {
-   "start": "0x2378e80",
-   "end": "0x23fd5b0",
+   "start": "0x2378d60",
+   "end": "0x23fd580",
    "functions": 3663,
-   "named": 39,
-   "label": "rage / GameRenderThread"
+   "named": 42,
+   "label": "GameRenderThread / fwMapTypes"
   },
   {
-   "start": "0x23fd5c0",
-   "end": "0x24c7790",
+   "start": "0x23fd5b0",
+   "end": "0x24c7730",
    "functions": 3663,
    "named": 524,
    "label": "RenderDevice / GpuGraphicsTextureUseAdapter"
   },
   {
-   "start": "0x24c7820",
-   "end": "0x25ef750",
+   "start": "0x24c7790",
+   "end": "0x25ef720",
    "functions": 3663,
    "named": 132,
    "label": "WeaponAnimations / Combat"
   },
   {
-   "start": "0x25ef7e0",
-   "end": "0x26a7d60",
+   "start": "0x25ef750",
+   "end": "0x26a7c70",
    "functions": 3663,
-   "named": 250,
+   "named": 258,
    "label": "GpuDynamicUpload / RenderScreenCapture"
   },
   {
-   "start": "0x26a7d80",
-   "end": "0x275dcf0",
+   "start": "0x26a7d60",
+   "end": "0x275dcd0",
    "functions": 3663,
    "named": 54,
    "label": "CDataFileMgr / SExtraFolderMount"
   },
   {
-   "start": "0x275dd00",
-   "end": "0x2810520",
+   "start": "0x275dcf0",
+   "end": "0x2810470",
    "functions": 3663,
    "named": 26,
    "label": "CPlayerFocusSpecialAbility / CCombatInfo"
   },
   {
-   "start": "0x2810610",
-   "end": "0x28d3f70",
+   "start": "0x2810520",
+   "end": "0x28d3f40",
    "functions": 3663,
-   "named": 87,
-   "label": "CBaseStatsSaveStructure / DirectStorage"
+   "named": 118,
+   "label": "TextTokenReader / CBaseStatsSaveStructure"
   },
   {
-   "start": "0x28d4020",
-   "end": "0x29b8270",
+   "start": "0x28d3f70",
+   "end": "0x29b8070",
    "functions": 3663,
-   "named": 86,
+   "named": 88,
    "label": "SaveGameCrypto / RenderFSR"
   },
   {
-   "start": "0x29b8480",
-   "end": "0x2a4ddc0",
+   "start": "0x29b8270",
+   "end": "0x2a4ddb0",
    "functions": 3663,
    "named": 19,
    "label": "WorldSys / CTheScripts"
   },
   {
-   "start": "0x2a4ddd0",
-   "end": "0x2ae52f0",
+   "start": "0x2a4ddc0",
+   "end": "0x2ae52c0",
    "functions": 3663,
    "named": 30,
    "label": "RenderUiMap / AsyncWorkScheduler"
   },
   {
-   "start": "0x2ae5320",
-   "end": "0x2baef70",
+   "start": "0x2ae52f0",
+   "end": "0x2baef40",
    "functions": 3663,
    "named": 18,
    "label": "GameModeManager"
   },
   {
-   "start": "0x2baef80",
-   "end": "0x2c7ab50",
+   "start": "0x2baef70",
+   "end": "0x2c7ab40",
    "functions": 3663,
    "named": 82,
    "label": "CObjectPopulation / CAnimManager"
   },
   {
-   "start": "0x2c7ab90",
-   "end": "0x2cee270",
+   "start": "0x2c7ab50",
+   "end": "0x2cee230",
    "functions": 3663,
    "named": 45,
    "label": "CConversationDictionary / CConversationList"
   },
   {
-   "start": "0x2cee290",
-   "end": "0x2dc8020",
+   "start": "0x2cee270",
+   "end": "0x2dc7910",
    "functions": 3663,
    "named": 52,
    "label": "CPedMotivationInfoManager / CTacticalAnalysis"
   },
   {
-   "start": "0x2dc8030",
-   "end": "0x2e8e4e0",
+   "start": "0x2dc8020",
+   "end": "0x2e8e4d0",
    "functions": 3663,
    "named": 85,
    "label": "CATCManager / WaterCpuView"
   },
   {
-   "start": "0x2e8e4f0",
-   "end": "0x2f228c0",
+   "start": "0x2e8e4e0",
+   "end": "0x2f22820",
    "functions": 3663,
    "named": 63,
    "label": "CDispatchHelperVolumes / TxnMetricReporter"
   },
   {
-   "start": "0x2f229c0",
-   "end": "0x301b6a0",
+   "start": "0x2f228c0",
+   "end": "0x301b680",
    "functions": 3663,
    "named": 41,
    "label": "CGameLogic / CConfigOnlineServices"
   },
   {
-   "start": "0x301b710",
-   "end": "0x310fa70",
+   "start": "0x301b6a0",
+   "end": "0x310fa10",
    "functions": 3663,
    "named": 52,
    "label": "CDoorInteractionDataList / CPopSchedule"
   },
   {
-   "start": "0x310fde0",
-   "end": "0x31c2d20",
+   "start": "0x310fa70",
+   "end": "0x31c2cd0",
    "functions": 3663,
    "named": 35,
    "label": "CUpperBodyIdleSettingsManager"
   },
   {
-   "start": "0x31c2d70",
-   "end": "0x32c65e0",
+   "start": "0x31c2d20",
+   "end": "0x32c65c0",
    "functions": 3663,
    "named": 122,
    "label": "RtBvh / RenderPass"
   },
   {
-   "start": "0x32c65f0",
-   "end": "0x332e570",
+   "start": "0x32c65e0",
+   "end": "0x332e550",
    "functions": 3663,
    "named": 5,
-   "label": "0x32c65f0"
+   "label": "0x32c65e0"
   },
   {
-   "start": "0x332e580",
-   "end": "0x340d350",
+   "start": "0x332e570",
+   "end": "0x340d320",
    "functions": 3663,
    "named": 115,
    "label": "MediaPlayback / RenderVfxVolumeNodensity"
   },
   {
-   "start": "0x340d360",
-   "end": "0x3530430",
+   "start": "0x340d350",
+   "end": "0x35303c0",
    "functions": 3663,
    "named": 17,
    "label": "CPedAccuracyManager / CTargettingDifficultyInfo"
   },
   {
-   "start": "0x3530a00",
-   "end": "0x3631a40",
+   "start": "0x3530430",
+   "end": "0x3631a30",
    "functions": 3663,
    "named": 51,
    "label": "RenderTexturePreset / CGraphicsDefinitionsData"
   },
   {
-   "start": "0x3631a60",
-   "end": "0x36a55a0",
+   "start": "0x3631a40",
+   "end": "0x36a54f0",
    "functions": 3663,
    "named": 1,
-   "label": "0x3631a60"
+   "label": "0x3631a40"
   },
   {
-   "start": "0x36a5730",
-   "end": "0x371ade0",
+   "start": "0x36a55a0",
+   "end": "0x371ada0",
    "functions": 3663,
    "named": 14,
    "label": "CVehicleConditionRoofState / CVehicleConditionEntryPointHasOpenableDoor"
   },
   {
-   "start": "0x371ae00",
-   "end": "0x378d8a0",
+   "start": "0x371ade0",
+   "end": "0x378d890",
    "functions": 3663,
    "named": 131,
    "label": "GpuSharedBindings / CVehicleModelInfo"
   },
   {
-   "start": "0x378d930",
-   "end": "0x38ade90",
+   "start": "0x378d8a0",
+   "end": "0x38adde0",
    "functions": 3663,
    "named": 5,
-   "label": "0x378d930"
+   "label": "0x378d8a0"
   },
   {
-   "start": "0x38adf40",
-   "end": "0x3a039f0",
+   "start": "0x38ade90",
+   "end": "0x3a039e0",
    "functions": 3663,
    "named": 43,
    "label": "GpuTextureStreamingAllocationCache / RenderPass"
   },
   {
-   "start": "0x3a03a30",
-   "end": "0x3b37870",
+   "start": "0x3a039f0",
+   "end": "0x3b37440",
    "functions": 3663,
    "named": 54,
    "label": "Sprinklers / GpuTextureStreamingAllocationCache"
   },
   {
-   "start": "0x3b37940",
-   "end": "0x3beba50",
+   "start": "0x3b37870",
+   "end": "0x3beba40",
    "functions": 3663,
    "named": 191,
    "label": "GpuTextureStreaming / CEnergyConfigInfos"
   },
   {
-   "start": "0x3beba90",
-   "end": "0x3cb4530",
+   "start": "0x3beba50",
+   "end": "0x3cb4520",
    "functions": 3663,
    "named": 17,
-   "label": "0x3beba90"
+   "label": "0x3beba50"
   },
   {
-   "start": "0x3cb4540",
-   "end": "0x3d969d0",
+   "start": "0x3cb4530",
+   "end": "0x3d969c0",
    "functions": 3663,
    "named": 5,
-   "label": "0x3cb4540"
+   "label": "0x3cb4530"
   },
   {
-   "start": "0x3d969e0",
-   "end": "0x3e4c5c0",
+   "start": "0x3d969d0",
+   "end": "0x3e4c500",
    "functions": 3663,
    "named": 96,
    "label": "GpuTextureStreaming / ManagedHeap"
   },
   {
-   "start": "0x3e4c6a0",
-   "end": "0x3ef3d10",
+   "start": "0x3e4c5c0",
+   "end": "0x3ef3c30",
    "functions": 3663,
    "named": 122,
    "label": "GameVirtualProxyAllocator / CPackFileMetaData"
   },
   {
-   "start": "0x3ef3d20",
-   "end": "0x4007fd0",
+   "start": "0x3ef3d10",
+   "end": "0x4007ed0",
    "functions": 3663,
    "named": 2,
-   "label": "0x3ef3d20"
+   "label": "0x3ef3d10"
   },
   {
-   "start": "0x4008210",
-   "end": "0x40a11a0",
+   "start": "0x4007fd0",
+   "end": "0x40a1190",
    "functions": 3663,
    "named": 81,
    "label": "VfxLightningStrikeSettings / VfxLightningKeyFrames"
   },
   {
-   "start": "0x40a1300",
-   "end": "0x4151d50",
+   "start": "0x40a11a0",
+   "end": "0x4151c70",
    "functions": 3663,
    "named": 9,
    "label": "CEntityComponentLodManagerData / crSkeletonData"
   },
   {
-   "start": "0x4151d80",
-   "end": "0x4227550",
+   "start": "0x4151d50",
+   "end": "0x42274c0",
    "functions": 3663,
    "named": 33,
-   "label": "rage / CDynamicScenarioManager"
+   "label": "CDynamicScenarioManager / SocketPoller"
   },
   {
-   "start": "0x42275a0",
-   "end": "0x42e6760",
+   "start": "0x4227550",
+   "end": "0x42e6750",
    "functions": 3663,
    "named": 0,
-   "label": "0x42275a0"
+   "label": "0x4227550"
   },
   {
-   "start": "0x42e6780",
-   "end": "0x4351000",
+   "start": "0x42e6760",
+   "end": "0x4350fd0",
    "functions": 3663,
    "named": 6,
    "label": "TransportMotionHelpers"
   },
   {
-   "start": "0x43510e0",
-   "end": "0x43e3940",
+   "start": "0x4351000",
+   "end": "0x43e3920",
    "functions": 3663,
    "named": 120,
    "label": "RenderSetup / GpuSubrenderJobPool"
   },
   {
-   "start": "0x43e3960",
-   "end": "0x440cea0",
+   "start": "0x43e3940",
+   "end": "0x440ce80",
    "functions": 3663,
    "named": 29,
-   "label": "0x43e3960"
+   "label": "0x43e3940"
   },
   {
-   "start": "0x440ceb0",
-   "end": "0x4468dd0",
+   "start": "0x440cea0",
+   "end": "0x4468d70",
    "functions": 3663,
    "named": 41,
    "label": "BinkMovie"
   },
   {
-   "start": "0x4468e40",
-   "end": "0x4517060",
+   "start": "0x4468dd0",
+   "end": "0x4516fa0",
    "functions": 3663,
    "named": 3,
-   "label": "0x4468e40"
+   "label": "0x4468dd0"
   },
   {
-   "start": "0x45170f0",
-   "end": "0x45d1480",
+   "start": "0x4517060",
+   "end": "0x45d1460",
    "functions": 3663,
    "named": 5,
-   "label": "0x45170f0"
+   "label": "0x4517060"
   },
   {
-   "start": "0x45d1520",
-   "end": "0x4619ee0",
+   "start": "0x45d1480",
+   "end": "0x4619ed0",
    "functions": 3663,
-   "named": 141,
+   "named": 140,
    "label": "camVehicleCustomSettingsMetadata / camVehicleCustomSettingsMetadataAdditionalBoundScalingVehicleSettings"
   },
   {
-   "start": "0x4619f10",
-   "end": "0x4728d90",
+   "start": "0x4619ee0",
+   "end": "0x4728ce0",
    "functions": 3663,
-   "named": 16,
+   "named": 17,
    "label": "camCinematicMountedCameraMetadataRelativePitchScalingToThrottle / camCinematicMountedCameraMetadataOrientationSpring"
   },
   {
-   "start": "0x4728e30",
-   "end": "0x4836880",
+   "start": "0x4728d90",
+   "end": "0x4836870",
    "functions": 3663,
-   "named": 106,
+   "named": 159,
    "label": "MotionFeature / MotionWeightedBonesFeature"
   },
   {
-   "start": "0x48368a0",
-   "end": "0x48caf10",
+   "start": "0x4836880",
+   "end": "0x48caec0",
    "functions": 3663,
-   "named": 11,
+   "named": 13,
    "label": "naOcclusionPortalEntityMetadata / LinearAllocator"
   },
   {
-   "start": "0x48caf40",
-   "end": "0x496e4e0",
+   "start": "0x48caf10",
+   "end": "0x496e450",
    "functions": 3663,
    "named": 1,
-   "label": "0x48caf40"
+   "label": "0x48caf10"
   },
   {
-   "start": "0x496e510",
-   "end": "0x4a80810",
+   "start": "0x496e4e0",
+   "end": "0x4a807a0",
    "functions": 3663,
    "named": 10,
    "label": "jpeg"
   },
   {
-   "start": "0x4a80870",
-   "end": "0x4b49ff0",
+   "start": "0x4a80810",
+   "end": "0x4b49f80",
    "functions": 3663,
    "named": 16,
-   "label": "rage"
+   "label": "ptxKeyframeSpec"
   },
   {
-   "start": "0x4b4a070",
-   "end": "0x4c06450",
+   "start": "0x4b49ff0",
+   "end": "0x4c06420",
    "functions": 3663,
    "named": 35,
-   "label": "rage / TaggedBlockHeapAllocator"
+   "label": "TaggedBlockHeapAllocator / LockedAllocator"
   },
   {
-   "start": "0x4c06460",
-   "end": "0x4ca2c80",
+   "start": "0x4c06450",
+   "end": "0x4ca2c70",
    "functions": 3663,
    "named": 25,
    "label": "SaveGameSigner / SaveGameVerifier"
   },
   {
-   "start": "0x4ca2cb0",
-   "end": "0x4d28720",
+   "start": "0x4ca2c80",
+   "end": "0x4d28680",
    "functions": 3663,
    "named": 0,
-   "label": "0x4ca2cb0"
+   "label": "0x4ca2c80"
   },
   {
-   "start": "0x4d28750",
-   "end": "0x4dd2dc0",
+   "start": "0x4d28720",
+   "end": "0x4dd2bf0",
    "functions": 3663,
    "named": 167,
    "label": "GpuGraphicsContext / GpuTextureStreaming"
   },
   {
-   "start": "0x4dd2e20",
-   "end": "0x4edafe0",
+   "start": "0x4dd2dc0",
+   "end": "0x4edaf70",
    "functions": 3663,
-   "named": 281,
+   "named": 282,
    "label": "GpuGraphicsContext / GpuComputeContext"
   },
   {
-   "start": "0x4edb0a0",
-   "end": "0x4fe0d00",
+   "start": "0x4edafe0",
+   "end": "0x4fe0ce0",
    "functions": 3663,
-   "named": 263,
+   "named": 281,
    "label": "GpuComputeContext / GpuTextureStreaming"
   },
   {
-   "start": "0x4fe0da0",
-   "end": "0x5105d00",
+   "start": "0x4fe0d00",
+   "end": "0x5105cf0",
    "functions": 3663,
-   "named": 253,
+   "named": 284,
    "label": "RenderSharedBindings / GpuGraphicsContext"
   },
   {
-   "start": "0x5105fb0",
-   "end": "0x524a8f0",
+   "start": "0x5105d00",
+   "end": "0x524a8e0",
    "functions": 3663,
-   "named": 116,
+   "named": 121,
    "label": "GpuTextureStreaming / grcTexture"
   },
   {
-   "start": "0x524a900",
-   "end": "0x53cdb30",
+   "start": "0x524a8f0",
+   "end": "0x53cdb00",
    "functions": 3663,
-   "named": 115,
+   "named": 128,
    "label": "RenderSharedBindings / GpuComputeTextureUseAdapter"
   },
   {
-   "start": "0x53cdb90",
-   "end": "0x55b7050",
+   "start": "0x53cdb30",
+   "end": "0x55b7040",
    "functions": 3663,
-   "named": 192,
+   "named": 200,
    "label": "RenderSharedBindings / GpuGraphicsContext"
   },
   {
-   "start": "0x55b70c0",
-   "end": "0x56d7470",
+   "start": "0x55b7050",
+   "end": "0x56d73f0",
    "functions": 3663,
-   "named": 160,
+   "named": 163,
    "label": "RenderDevice / SaveGameSignLib"
   },
   {
-   "start": "0x56d74c0",
-   "end": "0x578fe00",
+   "start": "0x56d7470",
+   "end": "0x578fc60",
    "functions": 3663,
    "named": 130,
    "label": "GpuSharedBindings / RenderPass"
   },
   {
-   "start": "0x578ff20",
-   "end": "0x57feee0",
+   "start": "0x578fe00",
+   "end": "0x57feeb0",
    "functions": 3663,
    "named": 35,
    "label": "crBoneNameTrieBuilder"
   },
   {
-   "start": "0x57fef10",
-   "end": "0x585eb70",
+   "start": "0x57feee0",
+   "end": "0x585eb40",
    "functions": 3663,
    "named": 151,
    "label": "AudioConfig / RenderSubsystems"
   },
   {
-   "start": "0x585eba0",
-   "end": "0x58c5210",
+   "start": "0x585eb70",
+   "end": "0x58c51b0",
    "functions": 3663,
    "named": 93,
    "label": "skel / RenderDevice"
   },
   {
-   "start": "0x58c5220",
-   "end": "0x591d4a0",
+   "start": "0x58c5210",
+   "end": "0x591d440",
    "functions": 3663,
    "named": 59,
-   "label": "rage"
+   "label": "0x58c5210"
   },
   {
-   "start": "0x591d500",
-   "end": "0x59764a0",
+   "start": "0x591d4a0",
+   "end": "0x5976470",
    "functions": 3663,
-   "named": 82,
+   "named": 83,
    "label": "CDispatchHelperVolumes / RenderDevice"
   },
   {
-   "start": "0x59764c0",
-   "end": "0x59bb080",
+   "start": "0x59764a0",
+   "end": "0x59baef0",
    "functions": 3663,
    "named": 83,
-   "label": "CDataFileMgr / rage"
+   "label": "CDataFileMgr"
   },
   {
-   "start": "0x59bb090",
-   "end": "0x59fe250",
+   "start": "0x59bb080",
+   "end": "0x59fe200",
    "functions": 3663,
    "named": 104,
    "label": "CPlayerInfo / WeaponAnimations"
   },
   {
-   "start": "0x59fe2b0",
-   "end": "0x5a42920",
+   "start": "0x59fe250",
+   "end": "0x5a428d0",
    "functions": 3663,
    "named": 126,
    "label": "CBaseStatsSaveStructure / CTaskPlayerOnFoot"
   },
   {
-   "start": "0x5a42980",
-   "end": "0x5a8db90",
+   "start": "0x5a42920",
+   "end": "0x5a8daa0",
    "functions": 3663,
    "named": 142,
-   "label": "rage / CTaskVehicleBlockCruiseInFront"
+   "label": "CTaskVehicleBlockCruiseInFront / CSaveGarages"
   },
   {
-   "start": "0x5a8dba0",
-   "end": "0x5aeb9e0",
+   "start": "0x5a8db90",
+   "end": "0x5aeb970",
    "functions": 3663,
    "named": 195,
-   "label": "pool / rage"
+   "label": "pool / RenderCascadeshadows"
   },
   {
-   "start": "0x5aebaa0",
-   "end": "0x5b4e880",
+   "start": "0x5aeb9e0",
+   "end": "0x5b4e870",
    "functions": 3663,
    "named": 108,
    "label": "GpuTextureStreaming / RenderDevice"
   },
   {
-   "start": "0x5b4e900",
-   "end": "0x5bf2e70",
+   "start": "0x5b4e880",
+   "end": "0x5bf2de0",
    "functions": 3663,
    "named": 151,
    "label": "Ped / RenderDevice"
   },
   {
-   "start": "0x5bf3010",
-   "end": "0x5ccf150",
+   "start": "0x5bf2e70",
+   "end": "0x5ccf100",
    "functions": 3663,
    "named": 221,
    "label": "RenderDevice / CGameWorld"
   },
   {
-   "start": "0x5ccf190",
-   "end": "0x5d172f0",
+   "start": "0x5ccf150",
+   "end": "0x5d17290",
    "functions": 3663,
    "named": 68,
-   "label": "0x5ccf190"
+   "label": "0x5ccf150"
   },
   {
-   "start": "0x5d17350",
-   "end": "0x5d7add0",
+   "start": "0x5d172f0",
+   "end": "0x5d7ad70",
    "functions": 3663,
    "named": 115,
    "label": "RtBvh"
   },
   {
-   "start": "0x5d7ae30",
-   "end": "0x5de2770",
+   "start": "0x5d7add0",
+   "end": "0x5de2750",
    "functions": 3663,
    "named": 232,
-   "label": "0x5d7ae30"
+   "label": "0x5d7add0"
   },
   {
-   "start": "0x5de2790",
-   "end": "0x5e42d10",
+   "start": "0x5de2770",
+   "end": "0x5e42cb0",
    "functions": 3663,
    "named": 76,
    "label": "AICondition"
   },
   {
-   "start": "0x5e42d70",
-   "end": "0x5e9a140",
+   "start": "0x5e42d10",
+   "end": "0x5e9a130",
    "functions": 3663,
-   "named": 104,
-   "label": "rage / AICondition"
+   "named": 106,
+   "label": "AICondition"
   },
   {
-   "start": "0x5e9a1a0",
-   "end": "0x5ed8a50",
+   "start": "0x5e9a140",
+   "end": "0x5ed8a30",
    "functions": 3663,
-   "named": 100,
+   "named": 101,
    "label": "RenderDevice / RenderSettings"
   },
   {
-   "start": "0x5ed8a70",
-   "end": "0x5f0be90",
+   "start": "0x5ed8a50",
+   "end": "0x5f0bd40",
    "functions": 3663,
    "named": 115,
    "label": "RenderSettings"
   },
   {
-   "start": "0x5f0bf60",
+   "start": "0x5f0be90",
    "end": "0x5f40960",
-   "functions": 3574,
+   "functions": 3575,
    "named": 303,
-   "label": "0x5f0bf60"
+   "label": "0x5f0be90"
   }
  ]
 }
