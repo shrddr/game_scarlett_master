@@ -5,9 +5,9 @@
   "sha256": "e95020b2fa4a721db3df59fdecf75621730ac559d8835252f6c3b658d5a08993"
  },
  "functions": 439472,
- "named": 10681,
- "percent": 2.43,
- "named_data": 3766,
+ "named": 10865,
+ "percent": 2.472,
+ "named_data": 3775,
  "classes": {
   "RenderSharedBindings": 256,
   "GpuGraphicsContext": 222,
@@ -30,7 +30,7 @@
    "start": "0x1000",
    "end": "0x128c60",
    "functions": 3663,
-   "named": 263,
+   "named": 270,
    "label": "GpuGraphicsContext / RenderDevice"
   },
   {
@@ -44,21 +44,21 @@
    "start": "0x225110",
    "end": "0x3441f0",
    "functions": 3663,
-   "named": 99,
+   "named": 106,
    "label": "CpuTextureImage / RenderDevice"
   },
   {
    "start": "0x3443b0",
    "end": "0x43b760",
    "functions": 3663,
-   "named": 69,
+   "named": 71,
    "label": "RenderEntityMeshletCulling / GpuTextureStreaming"
   },
   {
    "start": "0x43b770",
    "end": "0x529380",
    "functions": 3663,
-   "named": 84,
+   "named": 90,
    "label": "RsonWriter / GpuComputeContext"
   },
   {
@@ -72,91 +72,91 @@
    "start": "0x625880",
    "end": "0x6fe1a0",
    "functions": 3663,
-   "named": 71,
+   "named": 74,
    "label": "ComputeGraphBuffers / GpuBufferView"
   },
   {
    "start": "0x6fe260",
    "end": "0x8031a0",
    "functions": 3663,
-   "named": 57,
+   "named": 60,
    "label": "RenderDevice / fragType"
   },
   {
    "start": "0x8031d0",
    "end": "0x90a820",
    "functions": 3663,
-   "named": 75,
+   "named": 79,
    "label": "Rpf9Layout / GpuGraphicsContext"
   },
   {
    "start": "0x90a840",
    "end": "0xa0c400",
    "functions": 3663,
-   "named": 71,
+   "named": 79,
    "label": "GpuTextureReadback / RenderSharedBindings"
   },
   {
    "start": "0xa0cca0",
    "end": "0xaffed0",
    "functions": 3663,
-   "named": 70,
-   "label": "GpuShaderData / CControlMgr"
+   "named": 75,
+   "label": "GpuShaderData / FragmentBoundTable"
   },
   {
    "start": "0xafff80",
    "end": "0xc06910",
    "functions": 3663,
-   "named": 68,
+   "named": 75,
    "label": "ScaleformShader / RenderWindNew"
   },
   {
    "start": "0xc06950",
    "end": "0xd16ee0",
    "functions": 3663,
-   "named": 93,
+   "named": 97,
    "label": "RenderTarget / RenderMipGenerationTarget"
   },
   {
    "start": "0xd16f30",
    "end": "0xe280e0",
    "functions": 3663,
-   "named": 27,
+   "named": 31,
    "label": "RenderIndexRemap / RenderPass"
   },
   {
    "start": "0xe282f0",
    "end": "0xf486d0",
    "functions": 3663,
-   "named": 25,
-   "label": "0xe282f0"
+   "named": 32,
+   "label": "fragType"
   },
   {
    "start": "0xf48700",
    "end": "0x1090f40",
    "functions": 3663,
-   "named": 71,
+   "named": 75,
    "label": "RenderCascadeshadowsClassify / VehicleGlassComponent"
   },
   {
    "start": "0x1091020",
    "end": "0x11bc300",
    "functions": 3663,
-   "named": 37,
+   "named": 42,
    "label": "RenderPass / ImmediateMode"
   },
   {
    "start": "0x11bc330",
    "end": "0x12e10d0",
    "functions": 3663,
-   "named": 52,
+   "named": 58,
    "label": "GraphicsDepthStencilState / SamplerState"
   },
   {
    "start": "0x12e11a0",
    "end": "0x140dcf0",
    "functions": 3663,
-   "named": 49,
+   "named": 50,
    "label": "RenderIndirectLayoutBuilder / WorldSys"
   },
   {
@@ -184,7 +184,7 @@
    "start": "0x1791cf0",
    "end": "0x18ba7a0",
    "functions": 3663,
-   "named": 61,
+   "named": 65,
    "label": "crBoneNameTrieBuilder / crSkeletonData"
   },
   {
@@ -198,7 +198,7 @@
    "start": "0x19bb8a0",
    "end": "0x1ad8a60",
    "functions": 3663,
-   "named": 58,
+   "named": 63,
    "label": "GpuDescriptorTableCopies / AudioConfig"
   },
   {
@@ -212,28 +212,28 @@
    "start": "0x1c1f6d0",
    "end": "0x1dceaf0",
    "functions": 3663,
-   "named": 137,
+   "named": 138,
    "label": "GpuTextureStreamingAllocationCache / Ped"
   },
   {
    "start": "0x1dceb60",
    "end": "0x1fdd640",
    "functions": 3663,
-   "named": 189,
+   "named": 190,
    "label": "WorldSys / GpuGraphicsTextureUseAdapter"
   },
   {
    "start": "0x1fdd760",
    "end": "0x20a43d0",
    "functions": 3663,
-   "named": 81,
+   "named": 83,
    "label": "RenderSharedBindings"
   },
   {
    "start": "0x20a44a0",
    "end": "0x21487e0",
    "functions": 3663,
-   "named": 60,
+   "named": 62,
    "label": "GpuTextureStreaming / LockedAllocator"
   },
   {
@@ -275,7 +275,7 @@
    "start": "0x23fd5b0",
    "end": "0x24c7730",
    "functions": 3663,
-   "named": 524,
+   "named": 525,
    "label": "RenderDevice / GpuGraphicsTextureUseAdapter"
   },
   {
@@ -289,7 +289,7 @@
    "start": "0x25ef750",
    "end": "0x26a7c70",
    "functions": 3663,
-   "named": 258,
+   "named": 270,
    "label": "GpuDynamicUpload / RenderScreenCapture"
   },
   {
@@ -338,7 +338,7 @@
    "start": "0x2ae52f0",
    "end": "0x2baef40",
    "functions": 3663,
-   "named": 18,
+   "named": 19,
    "label": "GameModeManager"
   },
   {
@@ -415,7 +415,7 @@
    "start": "0x332e570",
    "end": "0x340d320",
    "functions": 3663,
-   "named": 115,
+   "named": 116,
    "label": "MediaPlayback / RenderVfxVolumeNodensity"
   },
   {
@@ -450,14 +450,14 @@
    "start": "0x371ade0",
    "end": "0x378d890",
    "functions": 3663,
-   "named": 131,
+   "named": 134,
    "label": "GpuSharedBindings / CVehicleModelInfo"
   },
   {
    "start": "0x378d8a0",
    "end": "0x38adde0",
    "functions": 3663,
-   "named": 5,
+   "named": 6,
    "label": "0x378d8a0"
   },
   {
@@ -527,7 +527,7 @@
    "start": "0x40a11a0",
    "end": "0x4151c70",
    "functions": 3663,
-   "named": 9,
+   "named": 12,
    "label": "CEntityComponentLodManagerData / crSkeletonData"
   },
   {
@@ -555,7 +555,7 @@
    "start": "0x4351000",
    "end": "0x43e3920",
    "functions": 3663,
-   "named": 120,
+   "named": 124,
    "label": "RenderSetup / GpuSubrenderJobPool"
   },
   {
@@ -604,7 +604,7 @@
    "start": "0x4728d90",
    "end": "0x4836870",
    "functions": 3663,
-   "named": 159,
+   "named": 162,
    "label": "MotionFeature / MotionWeightedBonesFeature"
   },
   {
@@ -639,7 +639,7 @@
    "start": "0x4b49ff0",
    "end": "0x4c06420",
    "functions": 3663,
-   "named": 35,
+   "named": 36,
    "label": "TaggedBlockHeapAllocator / LockedAllocator"
   },
   {
@@ -660,63 +660,63 @@
    "start": "0x4d28720",
    "end": "0x4dd2bf0",
    "functions": 3663,
-   "named": 167,
+   "named": 170,
    "label": "GpuGraphicsContext / GpuTextureStreaming"
   },
   {
    "start": "0x4dd2dc0",
    "end": "0x4edaf70",
    "functions": 3663,
-   "named": 282,
+   "named": 283,
    "label": "GpuGraphicsContext / GpuComputeContext"
   },
   {
    "start": "0x4edafe0",
    "end": "0x4fe0ce0",
    "functions": 3663,
-   "named": 281,
+   "named": 290,
    "label": "GpuComputeContext / GpuTextureStreaming"
   },
   {
    "start": "0x4fe0d00",
    "end": "0x5105cf0",
    "functions": 3663,
-   "named": 284,
+   "named": 288,
    "label": "RenderSharedBindings / GpuGraphicsContext"
   },
   {
    "start": "0x5105d00",
    "end": "0x524a8e0",
    "functions": 3663,
-   "named": 121,
+   "named": 124,
    "label": "GpuTextureStreaming / grcTexture"
   },
   {
    "start": "0x524a8f0",
    "end": "0x53cdb00",
    "functions": 3663,
-   "named": 128,
+   "named": 139,
    "label": "RenderSharedBindings / GpuComputeTextureUseAdapter"
   },
   {
    "start": "0x53cdb30",
    "end": "0x55b7040",
    "functions": 3663,
-   "named": 200,
+   "named": 217,
    "label": "RenderSharedBindings / GpuGraphicsContext"
   },
   {
    "start": "0x55b7050",
    "end": "0x56d73f0",
    "functions": 3663,
-   "named": 163,
+   "named": 164,
    "label": "RenderDevice / SaveGameSignLib"
   },
   {
    "start": "0x56d7470",
    "end": "0x578fc60",
    "functions": 3663,
-   "named": 130,
+   "named": 133,
    "label": "GpuSharedBindings / RenderPass"
   },
   {
@@ -737,7 +737,7 @@
    "start": "0x585eb70",
    "end": "0x58c51b0",
    "functions": 3663,
-   "named": 93,
+   "named": 94,
    "label": "skel / RenderDevice"
   },
   {
@@ -772,7 +772,7 @@
    "start": "0x59fe250",
    "end": "0x5a428d0",
    "functions": 3663,
-   "named": 126,
+   "named": 127,
    "label": "CBaseStatsSaveStructure / CTaskPlayerOnFoot"
   },
   {
@@ -807,7 +807,7 @@
    "start": "0x5bf2e70",
    "end": "0x5ccf100",
    "functions": 3663,
-   "named": 221,
+   "named": 222,
    "label": "RenderDevice / CGameWorld"
   },
   {
@@ -835,7 +835,7 @@
    "start": "0x5de2770",
    "end": "0x5e42cb0",
    "functions": 3663,
-   "named": 76,
+   "named": 77,
    "label": "AICondition"
   },
   {
